@@ -1,0 +1,51 @@
+.todo-item{
+    background-color: #d4d4d4;
+    display: flex;
+    margin-top: 10px;
+    width: 598px;
+    padding: 10px 8px; 
+    text-align: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+.inputbox{
+    outline: none;
+    border: none;
+    width: 97%;
+    background: transparent;
+}
+.input{
+    flex: 1 1 0;
+}
+.btn{
+    padding: 5px 4px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+.complete{
+    background-color: #ccbed7;
+}
+.style{
+    text-decoration: line-through;
+}
+.buttons{
+    display: flex;
+}
+.edit-btn,.delete{
+    position: relative;
+}
+p{
+     position: absolute;
+    padding: 5px 7px;
+    background-color: #ccc0d7;
+    left: 0px;
+    top: 35px;
+    display: none;
+}
+.edit-btn:hover p,.delete:hover p{
+    display: block;
+    background-color: gray;
+}
+
+
+
